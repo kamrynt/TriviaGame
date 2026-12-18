@@ -4,6 +4,14 @@ Submitted by: **Kamryn Tate**
 
 **Trivia** is an app that deploys random trivia for users to play
 
+## Play it in your browser
+
+**▶ https://kamrynt.github.io/TriviaGame/** (served by GitHub Pages from `docs/`)
+
+The web version is a plain HTML/CSS/JS port of the SwiftUI app, with no build step. It keeps the same flow as `TriviaManager.swift` (fetch from the Open Trivia Database, pick an answer, see it marked, next, final score, play again) and adds the two features this README lists as unfinished: the options screen (number, category, difficulty and type of questions) and a countdown timer that auto-submits. If the Open Trivia Database can't be reached, it falls back to a built-in deck in `docs/questions.js`. Keyboard: 1–4 to answer, Enter for next.
+
+To run it locally: `python3 -m http.server --directory docs` and open http://localhost:8000.
+
 Time spent: **5** hours spent in total
 
 ## Required Features
